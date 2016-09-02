@@ -28,3 +28,4 @@ Roadmap
 Extra
 -----
 * Copy Cho's figure on MLP and linearization of the space
+* Add differences between perceptron and MLP and specify the non linearity
