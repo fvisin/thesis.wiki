@@ -23,3 +23,8 @@ Roadmap
 \---
 
 **TOT: 30 gg**
+
+
+Extra
+-----
+* Copy Cho's figure on MLP and linearization of the space
