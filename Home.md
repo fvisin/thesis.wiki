@@ -29,3 +29,6 @@ Extra
 -----
 * Copy Cho's figure on MLP and linearization of the space
 * Add differences between perceptron and MLP and specify the non linearity
+* Add a bunch of nonlinearities:
+    * http://cs231n.github.io/neural-networks-1/
+    * http://stats.stackexchange.com/questions/115258/comprehensive-list-of-activation-functions-in-neural-networks-with-pros-cons
