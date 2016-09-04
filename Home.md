@@ -25,7 +25,7 @@ Roadmap
 - ReSeg (best before 17/9)
     - intro task, metrics.. (11/9)
     - current SOTA (13/9)
-    - rephrase paper (15/9)
+    - explain vgg, rephrase paper (15/9)
 - Video segmentation (best before 24/9)
     - intro task, metrics.. (16/9)
     - current SOTA (18/9)
