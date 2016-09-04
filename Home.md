@@ -10,25 +10,29 @@ Roadmap
 7. Conclusions
 
 ***
-
-**AVAILABLE: 45 gg**
-
-- Background (7)
-- ReNet (5)
-- ReSeg (5)
-- Video segmentation (7)
-- Intro (5)
-- Conclusions + Abstract (1)
-
+- Background (best before 7/9)
+    - backprop (5/9)
+    - convolutions (5/9)
+    - rnns (6/9)
+- ReNet (best before 12/9)
+    - current SOTA (8/9) --> ask Aaron if I have to update it
+    - rephrase paper (10/9)
+- ReSeg (best before 17/9)
+    - current SOTA (12/9)
+    - rephrase paper (14/9)
+- Video segmentation (best before 24/9)
+    - current SOTA (17/9)
+    - write model, etc (19/9)
+    - add results + samples, graphs, etc (22/9)
+- Intro (best before 29/9)
+    - how important everything is (23/9)
+- Conclusions + Abstract (best before 30/9)
+    - we did this and that bla bla (24/9)
 \---
-
-**TOT: 30 gg**
-
 
 Extra
 -----
 * Copy Cho's figure on MLP and linearization of the space
-* Add differences between perceptron and MLP and specify the non linearity
 * Add a bunch of nonlinearities:
     * http://cs231n.github.io/neural-networks-1/
     * http://stats.stackexchange.com/questions/115258/comprehensive-list-of-activation-functions-in-neural-networks-with-pros-cons
