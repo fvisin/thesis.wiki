@@ -1,4 +1,4 @@
-Roadmap
+Outline
 -------
 
 1. Abstract
@@ -10,6 +10,10 @@ Roadmap
 7. Conclusions
 
 ***
+
+Roadmap
+-------
+
 - Background (best before 7/9)
     - backprop (5/9)
     - convolutions (5/9)
