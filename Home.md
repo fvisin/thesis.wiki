@@ -40,3 +40,4 @@ Extra
     * http://cs231n.github.io/neural-networks-1/
     * http://stats.stackexchange.com/questions/115258/comprehensive-list-of-activation-functions-in-neural-networks-with-pros-cons
 * Generalization, over/underfitting
+* BN, why --> [look this](https://www.quora.com/Why-does-batch-normalization-help)
