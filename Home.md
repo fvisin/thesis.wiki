@@ -15,15 +15,15 @@ Roadmap
     - convolutions (5/9)
     - rnns (6/9)
 - ReNet (best before 12/9)
-    - intro task (7/9)
+    - intro task, metrics.. (7/9)
     - current SOTA (8/9) --> ask Aaron if I have to update it
     - rephrase paper (10/9)
 - ReSeg (best before 17/9)
-    - intro task (11/9)
+    - intro task, metrics.. (11/9)
     - current SOTA (13/9)
     - rephrase paper (15/9)
 - Video segmentation (best before 24/9)
-    - intro task (16/9)
+    - intro task, metrics.. (16/9)
     - current SOTA (18/9)
     - write model, etc (20/9)
     - add results + samples, graphs, etc (23/9)
@@ -39,3 +39,4 @@ Extra
 * Add a bunch of nonlinearities:
     * http://cs231n.github.io/neural-networks-1/
     * http://stats.stackexchange.com/questions/115258/comprehensive-list-of-activation-functions-in-neural-networks-with-pros-cons
+* Generalization, over/underfitting
