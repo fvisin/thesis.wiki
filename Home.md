@@ -19,7 +19,7 @@ Roadmap
     - convolutions (5/9)
     - rnns (6/9)
 - ReNet (best before 12/9)
-    - intro task, metrics.. (7/9)
+    - intro task, metrics (see [this](http://ufldl.stanford.edu/tutorial/supervised/SoftmaxRegression/)).. (7/9)
     - current SOTA (8/9) --> ask Aaron if I have to update it
     - rephrase paper (10/9)
 - ReSeg (best before 17/9)
