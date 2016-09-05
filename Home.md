@@ -47,3 +47,4 @@ Extra
 * BN, why --> [look this](https://www.quora.com/Why-does-batch-normalization-help)
 * Initialization
 * Cost functions? 
+* Increase nsamples at the end
