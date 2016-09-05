@@ -46,3 +46,4 @@ Extra
 * Generalization, over/underfitting [figures here](http://cs231n.github.io/neural-networks-1/)
 * BN, why --> [look this](https://www.quora.com/Why-does-batch-normalization-help)
 * Initialization
+* Cost functions? 
