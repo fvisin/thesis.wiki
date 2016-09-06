@@ -48,3 +48,4 @@ Extra
 * Initialization
 * Cost functions? 
 * Increase nsamples at the end
+* Train, valid, test
