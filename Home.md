@@ -16,7 +16,7 @@ Roadmap
 
 - Background (best before 7/9)
     - ~~backprop (5/9)~~
-    - convolutions (5/9)
+    - ~~convolutions (5/9)~~
     - rnns (6/9)
 - ReNet (best before 12/9)
     - intro task, metrics (see [this](http://ufldl.stanford.edu/tutorial/supervised/SoftmaxRegression/)).. (7/9)
