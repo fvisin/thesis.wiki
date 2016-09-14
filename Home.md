@@ -50,3 +50,7 @@ Extra
 * Increase nsamples at the end
 * Train, valid, test
 * Universal approximator [here](http://cs231n.github.io/neural-networks-1/)
+
+Very extra
+----------
+* Add figures for CNN activations from [here](http://folk.ntnu.no/alfredvc/workshop/cnn.html)
