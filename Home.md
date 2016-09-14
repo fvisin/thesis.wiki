@@ -15,7 +15,7 @@ Roadmap
 -------
 
 - Background (best before 7/9)
-    - backprop (5/9)
+    - ~~backprop (5/9)~~
     - convolutions (5/9)
     - rnns (6/9)
 - ReNet (best before 12/9)
@@ -49,3 +49,4 @@ Extra
 * Cost functions? 
 * Increase nsamples at the end
 * Train, valid, test
+* Universal approximator [here](http://cs231n.github.io/neural-networks-1/)
