@@ -54,3 +54,4 @@ Extra
 Very extra
 ----------
 * Add figures for CNN activations from [here](http://folk.ntnu.no/alfredvc/workshop/cnn.html)
+* Add filters from Krizhevsky ([here](http://cs231n.github.io/convolutional-networks/))
