@@ -57,3 +57,4 @@ Very extra
 * Add filters from Krizhevsky ([here](http://cs231n.github.io/convolutional-networks/))
 * Mention that the CNN filters are learned with BP
 * MLP as NxN convolutions with NxN input, Dilated convolutions
+* RNN why: var length sequence, long term dependency, stateful representation, memory
