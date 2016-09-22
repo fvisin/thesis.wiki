@@ -58,3 +58,4 @@ Very extra
 * Mention that the CNN filters are learned with BP
 * MLP as NxN convolutions with NxN input, Dilated convolutions
 * RNN why: var length sequence, long term dependency, stateful representation, memory
+* Altro cap con storia obj recognition / detection / segmentation (http://www.cs.unc.edu/~lazebnik/spring10/lec16_recognition_intro.pdf)
