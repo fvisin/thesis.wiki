@@ -60,3 +60,4 @@ Very extra
 * RNN why: var length sequence, long term dependency, stateful representation, memory
 * Altro cap con storia obj recognition / detection / segmentation (http://www.cs.unc.edu/~lazebnik/spring10/lec16_recognition_intro.pdf)
 * [A Tour of Machine Learning Algorithms](http://machinelearningmastery.com/a-tour-of-machine-learning-algorithms/)
+* [Why crossentropy](https://jamesmccaffrey.wordpress.com/2013/11/05/why-you-should-use-cross-entropy-error-instead-of-classification-error-or-mean-squared-error-for-neural-network-classifier-training/)
