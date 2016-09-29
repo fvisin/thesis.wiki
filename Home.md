@@ -54,6 +54,7 @@ Extra
 
 Very extra
 ----------
+* [Dilated conv](http://www.inference.vc/dilated-convolutions-and-kronecker-factorisation/)
 * How to pick parameters, study of VGG, etc.. [here](http://cs231n.github.io/convolutional-networks/#layersizepat)
 * Add figures for CNN activations from [here](http://folk.ntnu.no/alfredvc/workshop/cnn.html)
 * Add filters from Krizhevsky ([here](http://cs231n.github.io/convolutional-networks/))
