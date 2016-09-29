@@ -39,6 +39,7 @@ Roadmap
 
 Extra
 -----
+* SOTA chapter: take obj recognition from [here](http://cs231n.github.io/convolutional-networks/#layersizepat)
 * Copy Cho's figure on MLP and linearization of the space
 * Add a bunch of nonlinearities:
     * http://cs231n.github.io/neural-networks-1/
