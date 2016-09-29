@@ -19,9 +19,9 @@ Roadmap
     - ~~convolutions (5/9)~~
     - ~~rnns (6/9 -- 19/9)~~
 - ReNet (best before 12/9)
-    - intro task, metrics (see [this](http://ufldl.stanford.edu/tutorial/supervised/SoftmaxRegression/)).. (7/9)
-    - current SOTA (8/9) --> ask Aaron if I have to update it
-    - rephrase paper (10/9)
+    - ~~intro task, metrics (see [this](http://ufldl.stanford.edu/tutorial/supervised/SoftmaxRegression/)).. (7/9)~~
+    - current SOTA (8/9) --> avoided for now
+    - ~~rephrase paper (10/9)~~
 - ReSeg (best before 17/9)
     - intro task, metrics.. (11/9)
     - current SOTA (13/9)
@@ -59,3 +59,4 @@ Very extra
 * MLP as NxN convolutions with NxN input, Dilated convolutions
 * RNN why: var length sequence, long term dependency, stateful representation, memory
 * Altro cap con storia obj recognition / detection / segmentation (http://www.cs.unc.edu/~lazebnik/spring10/lec16_recognition_intro.pdf)
+* [A Tour of Machine Learning Algorithms](http://machinelearningmastery.com/a-tour-of-machine-learning-algorithms/)
