@@ -39,6 +39,8 @@ Roadmap
 
 Extra
 -----
+* Add negative samples for reseg
+* Add more in-depth description of the metrics (with mask)
 * SOTA chapter: take obj recognition from [here](http://cs231n.github.io/convolutional-networks/#layersizepat) and old SOTA in obj rec from [here](http://ac.els-cdn.com/S107731421300091X/1-s2.0-S107731421300091X-main.pdf?_tid=7a67587a-8646-11e6-9cac-00000aacb35d&acdnat=1475154974_933d282ce4b6d7cb58251860ea39b05f)
 * Copy Cho's figure on MLP and linearization of the space
 * Add a bunch of nonlinearities:
